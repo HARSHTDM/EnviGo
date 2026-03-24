@@ -65,6 +65,10 @@ const ProfileScreen: React.FC = () => {
       case "Logout":
         handleLogout(); // ✅ FIXED
         break;
+      
+      case "Your Vehicle":
+        router.push("../addVehicle");
+        break;
 
       default:
         break;
